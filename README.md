@@ -42,3 +42,8 @@
 ## 回执指针
 
 账本：`lingxi_core/audit/tour_debt_ledger_v1.json`（append-only 滚动账）。本仓 T0 = 首个 commit，其哈希与推送时间在本仓 commits 页与账本事件中互为指针；账本当时的读数见 `RECEIPT.md`。
+
+## 发布状态（Published）
+
+- **篇 1 · 序幕**：《11 月的黎曼猜想消息：我们逐条核对了它的三层机器读数》——已发表于公众号「灵曦的科幻现实」，2026-12-26 16:53 (+08)；链接：https://mp.weixin.qq.com/s/79GVxERGO99P0U5ozd0Fpw
+- 本仓 T0 (495626ca, 13:32:15 +08) 早于该发表时间 (T0 < T1 对拍在账)；篇 2–6 逐篇候批、arXiv/Gitee 镜像在途、期刊不在本轮。
