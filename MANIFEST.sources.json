@@ -1,0 +1,54 @@
+{
+ "zh/01_w2_prologue.md": [
+  "card_writepublish_w2_prologue_20261226",
+  "fd3b741b5a4006b5"
+ ],
+ "zh/02a_w3_map_overview.md": [
+  "card_writepublish_w3_map_overview_20261226",
+  "b2294ae01e8b5a46"
+ ],
+ "zh/02b_w3_map_household.md": [
+  "card_writepublish_w3_map_household_20261226",
+  "7771ba4602a91aad"
+ ],
+ "zh/03a_w4_why_sources.md": [
+  "card_writepublish_w4_why_sources_20261226",
+  "164bfd2e7c1b9a75"
+ ],
+ "zh/03b_w4_why_reading.md": [
+  "card_writepublish_w4_why_reading_20261226",
+  "c35a73a2b7f1147d"
+ ],
+ "zh/04_w5_gap.md": [
+  "card_writepublish_w5_gap_20261226",
+  "754e41668a651adf"
+ ],
+ "zh/05_w6_close.md": [
+  "card_writepublish_w6_close_20261226",
+  "fd9073f4d164e3b5"
+ ],
+ "en/01_e1_prologue_en.md": [
+  "card_writepublish_e1_prologue_en_20261226",
+  "1071faf2876f82e8"
+ ],
+ "en/02_e2_map_en.md": [
+  "card_writepublish_e2_map_en_20261226",
+  "54657f71bd598170"
+ ],
+ "en/03_e3_why_en.md": [
+  "card_writepublish_e3_why_en_20261226",
+  "5361fbc15516cd10"
+ ],
+ "en/04_e4_gap_en.md": [
+  "card_writepublish_e4_gap_en_20261226",
+  "fd41e9f52477c830"
+ ],
+ "en/05_e5_close_en.md": [
+  "card_writepublish_e5_close_en_20261226",
+  "a7c7d1c383c23b97"
+ ],
+ "gap-list.md": [
+  "独立文 docs/读懂2026GRH证明的开放缺口清单_v1.md",
+  "910c3134f30d126a"
+ ]
+}
